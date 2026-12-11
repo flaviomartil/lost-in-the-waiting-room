@@ -1,0 +1,12 @@
+{
+  "name": "lost-in-the-waiting-room",
+  "version": "0.1.0",
+  "description": "Lost in the Waiting Room: The appointment is booked. Is the clinic ready?",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/ready"
+  ]
+}

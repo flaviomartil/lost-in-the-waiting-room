@@ -1,0 +1,16 @@
+{
+  "tenant_id": "clinic-access-01",
+  "subject_id": "schedule-2026-12-13",
+  "policy_version": "readiness-v1",
+  "feed_current": true,
+  "scope_complete": false,
+  "appointments": [
+    {
+      "id": "APT-9",
+      "slot": "11:00-11:30",
+      "explicit_need": null,
+      "resource_id": null,
+      "confirmed": false
+    }
+  ]
+}

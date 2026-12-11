@@ -1,0 +1,30 @@
+{
+  "tenant_id": "clinic-access-01",
+  "subject_id": "schedule-2026-12-12",
+  "policy_version": "readiness-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "appointments": [
+    {
+      "id": "APT-1",
+      "slot": "09:00-09:30",
+      "explicit_need": "ASL_interpreter",
+      "resource_id": "INT-ASL-1",
+      "confirmed": true
+    },
+    {
+      "id": "APT-2",
+      "slot": "09:00-09:30",
+      "explicit_need": "ASL_interpreter",
+      "resource_id": "INT-ASL-1",
+      "confirmed": true
+    },
+    {
+      "id": "APT-3",
+      "slot": "10:00-10:30",
+      "explicit_need": "Spanish_medical_interpreter",
+      "resource_id": null,
+      "confirmed": false
+    }
+  ]
+}

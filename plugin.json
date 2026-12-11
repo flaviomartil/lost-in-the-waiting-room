@@ -1,0 +1,18 @@
+{
+  "name": "lost-in-the-waiting-room",
+  "displayName": "Lost in the Waiting Room",
+  "version": "0.1.0",
+  "description": "Lost in the Waiting Room: The appointment is booked. Is the clinic ready?",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/lost-in-the-waiting-room",
+  "repository": "https://github.com/himanshu5trpth/lost-in-the-waiting-room",
+  "skills": [
+    "skills/ready"
+  ],
+  "commands": [
+    "/ready"
+  ]
+}

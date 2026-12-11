@@ -1,0 +1,17 @@
+{
+  "name": "lost-in-the-waiting-room-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "lost-in-the-waiting-room",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/lost-in-the-waiting-room"
+      },
+      "description": "Lost in the Waiting Room: The appointment is booked. Is the clinic ready?",
+      "version": "0.1.0"
+    }
+  ]
+}
